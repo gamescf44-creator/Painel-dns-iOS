@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+"http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+
+<plist version="1.0">
+<dict>
+
+    <!-- Información del perfil -->
+
+    <key>PayloadType</key>
+    <string>Configuration</string>
+
+    <key>PayloadVersion</key>
+    <integer>1</integer>
+
+    <key>PayloadIdentifier</key>
+    <string>com.example.configprofile</string>
+
+    <key>PayloadUUID</key>
+    <string>CONFIG-1234-5678-9012</string>
+
+    <key>PayloadDisplayName</key>
+    <string> BOOT ⚙</string>
+
+    <key>PayloadDescription</key>
+    <string>
+ó .
+    </string>
+
+    <key>PayloadOrganization</key>
+    <string>kanarfxitff</string>
+
+    <!-- Payloads -->
+
+    <key>PayloadContent</key>
+    <array>
+
+        <!-- DNS -->
+
+        <dict>
+            <key>PayloadType</key>
+            <string>com.apple.dnsSettings.managed</string>
+
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+
+            <key>PayloadIdentifier</key>
+            <string>com.ios.freefire.dnsprofile</string>
+
+            <key>PayloadUUID</key>
+            <string>DNS-1234-5678-9012</string>
+
+            <key>PayloadDisplayName</key>
+            <string> AIMBOT FFH4X ✅✅</string>
+
+            <key>PayloadDescription</key>
+            <string>©Instagram:@knarfxitff</string>
+
+            <key>PayloadOrganization</key>
+            <string>©@knarfxitff</string>
+
+            <key>DNSSettings</key>
+            <dict>
+                <key>ServerAddresses</key>
+                <array>
+                    <string>8.8.8.8</string>
+                    <string>8.8.4.4</string>
+                </array>
+
+                <key>SearchDomains</key>
+                <array>
+                    <string>example.com</string>
+                    <string>freefire.com</string>
+                </array>
+            </dict>
+        </dict>
+
+        <!-- Configuración (mantido visualmente) -->
+
+        <dict>
+            <key>PayloadType</key>
+            <string>com.apple.preferences</string>
+
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+
+            <key>PayloadIdentifier</key>
+            <string>com.ios.freefire.settings</string>
+
+            <key>PayloadUUID</key>
+            <string>SETTINGS-1234-5678-9012</string>
+
+            <key>PayloadDisplayName</key>
+            <string> BOT ⚙</string>
+
+            <key>PayloadDescription</key>
+            <string> ADIQURIRA XIT/PAINEL IOS ANTIBAN NOZAP:(99)98471-2405</string>
+
+            <key>PayloadOrganization</key>
+            <string>@kanarfxitff</string>
+
+            <key>SettingsMap</key>
+            <dict>
+
+                <key>WeaponsConfig</key>
+                <string>
+alias recoilSw_usp "recoil 0.27"
+alias recoilSw_glock18 "recoil 0.25"
+alias recoilSw_deagle "recoil 0.16"
+alias recoilSw_p228 "recoil 0.37"
+alias recoilSw_elite "recoil 0.39"
+alias recoilSw_fiveseven "recoil 0.42"
+alias recoilSw_xm1014 "recoil 1.8"
+alias recoilSw_m3 "recoil 1.83"
+alias recoilSw_mp5 "recoil 1.6892"
+alias recoilSw_FamaS "recoil 1.32"
+alias recoilSw_tmp "recoil 1.66"
+alias recoilSw_p90 "recoil 1.709"
+alias recoilSw_mac10 "recoil 1.71"
+alias recoilSw_ump45 "recoil 1.72"
+alias recoilSw_ak47 "recoil 1.710201"
+alias recoilSw_sg552 "recoil 1.739"
+alias recoilSw_m4a1 "recoil 1.62"
+alias recoilSw_aug "recoil 1.718"
+alias recoilSw_scout "recoil 1.7"
+alias recoilSw_awp "recoil 1.77"
+alias recoilSw_g3sg1 "recoil 0.018"
+alias recoilSw_sg550 "recoil 0.027"
+alias recoilSw_m249 "recoil 1.82"
+alias recoilSw_knife "recoil 0.282"
+alias recoilSw_flashbang "recoil 1.282"
+alias recoilSw_hegrenade "recoil 1.282"
+alias recoilSw_smokegrenade "recoil 1.282"
+alias recoilSw_c4 "recoil 0.0"
+alias recoilSw_tactical "recoil 0.282"
+alias recoilSw_ "recoil 0.302"
+                </string>
+
+                <!-- HEADSHOT TIME -->
+
+                <key>HeadshotTime</key>
+                <string>
+Aimbot 1Vec s 17 d 20Fov 30AimThru 1AvDraw 1BoxEsp 0VisibleEsp 0FarEsp 0WallHack 0BunnyHop 0Crosshair 0AimKey mouse2CounterTerrorist_color 0 128 255Terrorist_color 255 66 66Visible_color 0 255 0
+                </string>
+
+            </dict>
+        </dict>
+
+    </array>
+
+</dict>
+</plist>
